@@ -9,6 +9,10 @@ PhD (Finance) · MSc Financial Engineering · FCMA · FCPA · CIMA (UK) · CSAA 
 [![Website](https://img.shields.io/badge/Web-imranbhatti.com-111?logo=googlechrome&logoColor=white)](https://imranbhatti.com)
 [![MIB Financial Management](https://img.shields.io/badge/MIB-Financial%20Management-2E7D32)](https://mibfms.com)
 [![Cybervion](https://img.shields.io/badge/Cybervion-AI%20Technologies-6A1B9A)](https://cybervion.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-63%20notebooks-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/mimran666)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-drimranbhatti-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/drimranbhatti)
+[![Devpost](https://img.shields.io/badge/Devpost-drimranbhatti-003E54?logo=devpost&logoColor=white)](https://devpost.com/drimranbhatti)
+[![Peer Benchmark](https://img.shields.io/badge/Live%20tool-Peer%20Benchmark%20for%20CFOs-E65100)](https://drimranbhatti.github.io/global-firm-financials/)
 
 ---
 

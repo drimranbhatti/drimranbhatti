@@ -14,6 +14,8 @@ PhD (Finance) · MSc Financial Engineering · FCMA · FCPA · CIMA (UK) · CSAA 
 [![Devpost](https://img.shields.io/badge/Devpost-drimranbhatti-003E54?logo=devpost&logoColor=white)](https://devpost.com/drimranbhatti)
 [![Peer Benchmark](https://img.shields.io/badge/Live%20tool-Peer%20Benchmark%20for%20CFOs-E65100)](https://drimranbhatti.github.io/global-firm-financials/)
 [![Notion portfolio](https://img.shields.io/badge/Notion-Portfolio-000000?logo=notion&logoColor=white)](https://quartz-tricorne-b76.notion.site/Dr-Muhammad-Imran-Bhatti-PhD-Finance-Data-and-AI-Portfolio-4196c6360b3881ddb655f071807bf15d)
+[![Option Pricer](https://img.shields.io/badge/Live%20app-Option%20Pricer-1F5F8B)](https://huggingface.co/spaces/drimranbhatti/option-pricer)
+[![Portfolio Optimizer](https://img.shields.io/badge/Live%20app-Portfolio%20Optimizer-2F7D4F)](https://huggingface.co/spaces/drimranbhatti/portfolio-optimizer)
 
 ---
 

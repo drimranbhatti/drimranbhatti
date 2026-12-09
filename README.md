@@ -5,6 +5,8 @@
 PhD (Finance) · MSc Financial Engineering · FCMA · FCPA · CIMA (UK) · CSAA · *US CPA in progress*
 ~25 years across corporate, start-up (multiple CFO roles) and public-sector finance · Chairman, ICMA International USA Branch Council (2025-27) · CEO, Cybervion AI Technologies · Maryland, USA
 
+📚 **Author of the *50 AI Agents* book series for finance professionals: [50aiagents.us](https://50aiagents.us)**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-drimranbhatti-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/drimranbhatti)
 [![Website](https://img.shields.io/badge/Web-imranbhatti.com-111?logo=googlechrome&logoColor=white)](https://imranbhatti.com)
 [![MIB Financial Management](https://img.shields.io/badge/MIB-Financial%20Management-2E7D32)](https://mibfms.com)
@@ -16,6 +18,7 @@ PhD (Finance) · MSc Financial Engineering · FCMA · FCPA · CIMA (UK) · CSAA 
 [![Notion portfolio](https://img.shields.io/badge/Notion-Portfolio-000000?logo=notion&logoColor=white)](https://quartz-tricorne-b76.notion.site/Dr-Muhammad-Imran-Bhatti-PhD-Finance-Data-and-AI-Portfolio-4196c6360b3881ddb655f071807bf15d)
 [![Option Pricer](https://img.shields.io/badge/Live%20app-Option%20Pricer-1F5F8B)](https://huggingface.co/spaces/drimranbhatti/option-pricer)
 [![Portfolio Optimizer](https://img.shields.io/badge/Live%20app-Portfolio%20Optimizer-2F7D4F)](https://huggingface.co/spaces/drimranbhatti/portfolio-optimizer)
+[![Books](https://img.shields.io/badge/Books-50%20AI%20Agents-B71C1C?logo=bookstack&logoColor=white)](https://50aiagents.us)
 
 ---
 
@@ -36,24 +39,3 @@ PhD (Finance) · MSc Financial Engineering · FCMA · FCPA · CIMA (UK) · CSAA 
 | [**reinforcement-learning-finance**](https://github.com/drimranbhatti/reinforcement-learning-finance) | Multi-armed bandits for sector rotation, dynamic programming for optimal execution (Almgren-Chriss), Q-learning trading agent: tested out of sample, net of costs |
 | [**nietzsche-char-lstm**](https://github.com/drimranbhatti/nietzsche-char-lstm) | Character-level LSTM language model: held-out perplexity 4.07, temperature sampling, beam-search word completion |
 | [**data-science-portfolio**](https://github.com/drimranbhatti/data-science-portfolio) | 34 business-analytics projects: **credit-risk scorecard (WoE/IV, PD, profit cut-off)**, **price-volume-mix bridge (FP&A)**, **AP invoice automation (PDF extraction, three-way match, fraud checks)**, **ERP ledger consolidation & SAP GL flattening (VAT, GRNI controls)**, **audit analytics (journal-entry testing, Benford)**, FX risk/VaR, churn with profit-optimal targeting, SaaS MRR/cohorts/LTV, valuation, demand forecasting, NLP, deep learning (CNN, seq2seq), SQL |
-| [**finance-python-utilities**](https://github.com/drimranbhatti/finance-python-utilities) | Tested helpers: Coinbase/Kraken daily data with cross-venue checks (median basis ~1 bp), and PowerPoint/PDF/Word text and table extraction for review workflows |
-
-Every repository is **tested, executed end-to-end and documented**, with results reported honestly, including what didn't work.
-
-## 💼 How I can help
-
-| Service | Through |
-|---|---|
-| Fractional CFO / controller, accounting clean-up, audit readiness, GAAP/GASB reporting | [MIB Financial Management](https://mibfms.com) |
-| AI-for-finance implementation, automation, Copilot/Gemini/Claude workshops | MIB AI Labs · [Cybervion AI Technologies](https://cybervion.com) |
-| Quant & risk model development and **independent model validation** (pricing, VaR/ES, stress tests) | [Get in touch](https://www.linkedin.com/in/drimranbhatti) |
-| Power BI / DAX dashboards, FP&A, variance analysis, financial data engineering | [Get in touch](https://www.linkedin.com/in/drimranbhatti) |
-| Research supervision & econometrics (panel data, DEA, efficiency studies) | [imranbhatti.com](https://imranbhatti.com) |
-
-## 🧰 Toolkit
-**Languages & data:** Python (NumPy, pandas, SciPy, statsmodels, scikit-learn, TensorFlow/Keras, arch, linearmodels, pgmpy) · SQL · DAX / Power BI · Excel/VBA
-**Quant:** derivatives pricing, stochastic volatility, Monte Carlo, time-series econometrics (GARCH, VAR), portfolio construction, VaR/ES, regime models
-**Finance:** FP&A, fund accounting, AP/AR, payroll compliance, fixed assets, year-end close, audit, GAAP / GASB
-
----
-<sub>Contact me via LinkedIn or imranbhatti.com.</sub>
